@@ -5,8 +5,8 @@
 ## Contact attempts
 | Date and time (PKT) | Channel | What I sent | Reply |
 |---|---|---|---|
-| <date, time> | WhatsApp (Devatrix support) | Asked who my mentor is, sent 5 questions | None yet |
-| <date, time> | Email (devatrixtechnologies@gmail.com) | Asked who my mentor is, sent 5 questions | None yet |
+| 2026-12-25, 6:16 PM | WhatsApp (Devatrix support) | Asked who my mentor is, sent 5 questions | None yet |
+| 2026-12-28, 1:37 AM | Email (devatrixtechnologies@gmail.com) | Asked who my mentor is, sent 5 questions | None yet |
 
 ## Questions sent
 1. Who uses the assistant day to day?
