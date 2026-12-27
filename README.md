@@ -61,4 +61,4 @@ python tests\run_acceptance.py   # 12 questions, uses the API
 - A citation shows what was retrieved, so staff should still check the answer.
 
 ## Credits
-Libraries: Streamlit, scikit-learn, google-genai, Pydantic. Built with help from Claude (AI assistant).
+Libraries: Streamlit, scikit-learn, google-genai, Pydantic.
